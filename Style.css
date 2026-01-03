@@ -1,0 +1,122 @@
+* {
+    font-family: "Montserrat Alternates", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 1440;
+    height: 900;
+    top: -1367px;
+    left: -3216px;
+}
+
+header {
+    margin: 44px 0 90px 76px
+}
+
+.link-header {
+    color: #989D9C;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: normal;
+    cursor: pointer;
+    margin-right: 23px;
+}
+
+.button-header {
+    background: #665AE1;
+    border-radius: 20.5px;
+    width: 130px;
+    height: 41px;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: normal;
+    color: #FFFFFF;
+}
+
+.img-log {
+    width: 468px;
+    height: 500px;
+    margin: 5px 20px 20px 123px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin-left: 86px;
+}
+
+h1 {
+    color: #515151;
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 122px;
+}
+
+h2 {
+    color: #515151;
+    font-size: 58px;
+    font-weight: 500;
+    line-height: 71px;
+}
+
+p {
+    color: #848484;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+    width: 520px;
+    margin-top: 30px;
+    margin-bottom: 55px;
+}
+
+.button-main {
+    background: #adff00;
+    border-radius: 30px;
+    width: 239px;
+    height: 64px;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(0px 4px 4px rgba(0, .0, .0, 0.25));
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 34px;
+    color: #000000;
+    margin: 0px 0px 26px 0px;
+}
+
+@media screen and (max-width: 400px) {
+    p {
+        display: none;
+    }
+
+    header {
+        display: none;
+    }
+
+    .img-log {
+        width: 300px;
+        height: 300px;
+        margin: 20px 50px;
+    }
+
+    h1 {
+        width: 312px;
+        height: 120px;
+        margin: auto;
+        display: block;
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    h2 {
+        width: 279px;
+        height: 111px;
+        margin: auto;
+        display: block;
+        font-size: 35px;
+    }
+
+
+}
